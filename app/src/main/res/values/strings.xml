@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AndroidLearningRecord</string>
+    <string name="toolbar_menu_about">关于</string>
+</resources>

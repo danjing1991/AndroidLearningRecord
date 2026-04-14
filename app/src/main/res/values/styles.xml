@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CustomButtonStyle" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:backgroundTint">@color/black</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Button</item>
+    </style>
+    <!-- 设置Toolbar标题字体的颜色大小 -->
+    <style name="Toolbar.TitleText" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textColor">@color/white</item><!--toolbar标题字体颜色-->
+    </style>
+    <!--toolbat menu的字体颜色和大小-->
+    <style name="ToolbarTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="actionMenuTextColor">#978CB3</item> <!--menu字体颜色-->
+        <item name="android:textSize">18sp</item> <!--menu字体大小-->
+    </style>
+    <!--设置溢出菜单弹出位置-->
+    <style name="OverflowMenuStyle" parent="@style/Widget.AppCompat.PopupMenu.Overflow">
+        <!-- 是否覆盖锚点，默认为true，即盖住Toolbar -->
+        <item name="overlapAnchor">false</item>
+        <item name="actionMenuTextColor">@color/colorPrimary</item>
+    </style>
+</resources>

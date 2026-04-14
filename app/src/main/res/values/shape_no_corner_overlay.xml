@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ShapeAppearanceOverlay.Button" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">0dp</item> <!-- 设置为0dp以去除圆角 -->
+    </style>
+</resources>
